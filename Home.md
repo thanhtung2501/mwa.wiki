@@ -11,3 +11,11 @@ Link: https://mm.tt/2696738570?t=YEcm0Wezii
 Link: https://drive.google.com/file/d/10z5Br4jgzVX2lS0qUiI9VkVwtA_MlCOD/view?usp=share_link
 
 ![MWA final project drawio](https://user-images.githubusercontent.com/118146780/232344204-55ee5abc-0030-42e7-b1a9-f505b3aaf1ad.png)
+
+
+Requirement references:
+* https://www.arl-iowa.org/pet-help/lost-and-found-pets/my-pet-is-missing/
+* https://www.noahsark.org/adopt-cats/
+
+Technical reference:
+* https://ngrx.io/guide/store
