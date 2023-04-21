@@ -1,5 +1,10 @@
 ## Requirement
-The application
+The application will take responsibility to rescue poor pets which are abandoned. In another word, the application is used for people who want to report missing or found animal(s) or adopt pets which will help to take care of the beautiful pets better.
+
+The application has three main functions:
+1. I missed my pet: create a report to describe the pet when it was lost.
+2. I found a pet: create a report when someone found a pet and wants to return it to the owner.
+3. I want to adopt pets: after 30 days of the pets being reported, they will be available for adoption.
 
 ## Use case
 Link: https://mm.tt/2696738570?t=YEcm0Wezii
